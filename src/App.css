@@ -1,0 +1,22 @@
+.cart {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin: 80px;
+  padding: 150px;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.cart-items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
